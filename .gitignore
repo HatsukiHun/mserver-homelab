@@ -1,0 +1,6 @@
+﻿.env
+vw-data/
+backups/
+*.tar.gz
+*.sqlite3
+*.pem
